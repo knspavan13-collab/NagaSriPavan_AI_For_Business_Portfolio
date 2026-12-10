@@ -2,7 +2,7 @@
 
 **Student Name: Naga Sri Pavan Kambhampati**<br>
 **University: Southwest Baptist University**<br>
-**Course: Applied AI: Solutions for Business and Technology (CIS-5523-HYB2C)**<br>
+**Course: Applied AI Solutions for Business and Technology (CIS-5523-HYB2C)**<br>
 
 ---
 
